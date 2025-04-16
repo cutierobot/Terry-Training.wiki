@@ -5,6 +5,7 @@ Thought it might be wise to document my progress every once in a while and ackno
 - dbContext setup
 - 4 Projects (Application, Persistence, Domain, and API)
 - Fluent Validator for Product
+    - [This](https://medium.com/@lucas.and227/fluent-validation-with-net-core-da0d9da73c8a) Medium article was very helpful
 - Get Product by Id API call
 - create new Product, with checking
 - ProductDTO
