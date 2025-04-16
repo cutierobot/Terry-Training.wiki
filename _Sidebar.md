@@ -1,2 +1,4 @@
 - My understanding and why things are done certain ways
     - [Entities, DTO's, and AutoMapper](https://github.com/cutierobot/Terry-Training/wiki/Entities,-DTO's,-and-AutoMapper)
+- Progress Updates
+    - [Progress Update One](https://github.com/cutierobot/Terry-Training/wiki/Progress-Update-One)
