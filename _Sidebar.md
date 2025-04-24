@@ -2,3 +2,5 @@
     - [Entities, DTO's, and AutoMapper](https://github.com/cutierobot/Terry-Training/wiki/Entities,-DTO's,-and-AutoMapper)
 - Progress Updates
     - [Progress Update One](https://github.com/cutierobot/Terry-Training/wiki/Progress-Update-One)
+- My Mentor Check ins and feedback
+    - [First Mentor Check](https://github.com/cutierobot/Terry-Training/wiki/First-Mentor-Check)
