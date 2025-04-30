@@ -1,5 +1,6 @@
 - My understanding and why things are done certain ways
     - [Entities, DTO's, and AutoMapper](https://github.com/cutierobot/Terry-Training/wiki/Entities,-DTO's,-and-AutoMapper)
+    - [Repository and Unit of Work Pattern](https://github.com/cutierobot/Terry-Training/wiki/Repository-and-Unit-of-Work-Pattern)
 - Progress Updates
     - [Progress Update One](https://github.com/cutierobot/Terry-Training/wiki/Progress-Update-One)
 - My Mentor Check ins and feedback
