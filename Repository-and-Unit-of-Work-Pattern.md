@@ -1,10 +1,17 @@
 
 <img width="770" alt="image" src="https://github.com/user-attachments/assets/0542d4f9-5708-4fa7-979a-4e0afe3b9e51" />
-
+Both of these patterns are intended to be used to seperate the business logic and data access layers. Getting to this part of your code assumes you already have your _Models_ entities created and have a _DBContext_ already to go.
 
 # Repository
 
+- For each _Entity_ type, there should be a matching _Repository_
+- There are 2 things
+    - Repository Interface
+    - Repository Class
+- Will serve us all our CRUD operations
+
 # Unit of Work
+It seems  *Unit of Work* is often used with _Repository_ pattern, from what I can tell.
 
 # References
 [Repository Pattern Implementation in ASP.NET Core](https://medium.com/net-core/repository-pattern-implementation-in-asp-net-core-21e01c6664d7)
@@ -16,3 +23,5 @@
 [Unit of Work and Repository Patterns in C#](https://arifoglutarik.medium.com/unit-of-work-and-repository-patterns-with-dependency-injection-in-c-060184ccc21e)
 
 [Understanding Unit of Work in C# and Its Implementation with Entity Framework Core](https://medium.com/@differentiate.function/understanding-unit-of-work-in-c-and-its-implementation-with-entity-framework-core-613552995237)
+
+[Implementing the Repository and Unit of Work Patterns in an ASP.NET MVC Application (9 of 10)](https://learn.microsoft.com/en-us/aspnet/mvc/overview/older-versions/getting-started-with-ef-5-using-mvc-4/implementing-the-repository-and-unit-of-work-patterns-in-an-asp-net-mvc-application)
