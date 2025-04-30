@@ -1,6 +1,6 @@
 Just two things so far.  
  
-1.  With your Persistence models, when you are specifying your navigation properties, use the "virtual" keyword.  For example, public virtual ICollection<OrderLine> OrderLines {get; }.   EF needs this for some reason or another.    
+1.  With your Persistence models, when you are specifying your navigation properties, use the "virtual" keyword.  For example, `public virtual ICollection<OrderLine> OrderLines {get; }`.   EF needs this for some reason or another.    
  
 2.  In your TerryDbContext.cs you have a question about whether or not to specifically define the relationships.  From what I've read, it should not be needed if you are following correct naming conventions and have both sides covered, by that I mean:
  
