@@ -1,17 +1,17 @@
 
 <img width="770" alt="image" src="https://github.com/user-attachments/assets/0542d4f9-5708-4fa7-979a-4e0afe3b9e51" />
-Both of these patterns are intended to be used to seperate the business logic and data access layers. Getting to this part of your code assumes you already have your _Models_ entities created and have a _DBContext_ already to go.
+Both of these patterns are intended to be used to seperate the business logic and data access layers. Getting to this part of your code assumes you already have your __Models__ entities created and have a __DBContext__ already to go.
 
 # Repository
 
-- For each _Entity_ type, there should be a matching _Repository_
+- For each _Entity_ type, there should be a matching __Repository__
 - There are 2 things
     - Repository Interface
     - Repository Class
 - Will serve us all our CRUD operations
 
 # Unit of Work
-It seems  *Unit of Work* is often used with _Repository_ pattern, from what I can tell.
+It seems  *Unit of Work* is often used with __Repository__ pattern, from what I can tell.
 
 # References
 [Repository Pattern Implementation in ASP.NET Core](https://medium.com/net-core/repository-pattern-implementation-in-asp-net-core-21e01c6664d7)
