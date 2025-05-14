@@ -1,6 +1,6 @@
 
 <img width="770" alt="image" src="https://github.com/user-attachments/assets/0542d4f9-5708-4fa7-979a-4e0afe3b9e51" />
-Both of these patterns are intended to be used to seperate the business logic and data access layers. Getting to this part of your code assumes you already have your __Models__ entities created and have a __DBContext__ already to go.
+Both of these patterns are intended to be used to seperate the business logic and data access layers. Getting to this part of your code assumes you already have your _Models_ entities created and have a __DBContext__ already to go.
 
 # Repository
 
