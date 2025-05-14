@@ -29,6 +29,7 @@ It seems  *Unit of Work* is often used with _Repository_ pattern, from what I ca
 2. Create a base repository, e.g. `IRepositoryBase` and `RepositoryBase`, for basic CRUD operations
 3. For each _Model_ create a _Repository_ and interfaces for each model, using the `RepositoryBase`. This is for model specific operations, such as getAllOrdersOnThisDate
 4. Create the `UnitOfWork` class
+5. Then use the _UnitOfWork_ class in your services implementation.
 
 
 ## Ways to implement the UnitOfWork class
