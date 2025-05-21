@@ -19,6 +19,18 @@ Both of these patterns are intended to be used to seperate the business logic an
     - Repository Class
 - Will serve us all our CRUD operations
 
+
+```csharp
+public interface IRepository<T> where T : class
+{
+    Task<IEnumerable<T>> GetAllAsync();
+    Task<T> GetByIdAsync(int id);
+    Task AddAsync(T entity);
+    Task UpdateAsync(T entity);
+    Task DeleteAsync(int id);
+}
+```
+
 # Unit of Work
 It seems  *Unit of Work* is often used with _Repository_ pattern, from what I can tell. In simple language, Unit of Work is a group of things that needs to be done 100% all together or not at all. Think SQL transaction with 3 `UPDATE`'s if if errors on the second `UPDATE` it will revert the first one. This is my understanding of it anyway from
 
