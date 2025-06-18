@@ -40,7 +40,7 @@ It seems  *Unit of Work* is often used with _Repository_ pattern, from what I ca
 1. Create _Models_ of db tables
 2. Create a base repository, e.g. `IRepositoryBase` and `RepositoryBase`, for basic CRUD operations
 3. For each _Model_ create a _Repository_ and interfaces for each model, using the `RepositoryBase`. This is for model specific operations, such as getAllOrdersOnThisDate
-4. Create the `UnitOfWork` class
+4. Create the `UnitOfWork` class in *Persistence*, `IUnitOfWork` is saved in *Application/Interfaces/*
 5. Then use the _UnitOfWork_ class in your services implementation.
 
 
@@ -48,6 +48,7 @@ It seems  *Unit of Work* is often used with _Repository_ pattern, from what I ca
 
 ### OG way
 This approach is the most common. Co-pilot default used it and [this medium article](https://medium.com/@robhutton8/entity-framework-vs-repository-pattern-vs-unit-of-work-9fa093bd59e4) also used it.
+
 
 ```c#
 public class UnitOfWork : IUnitOfWork
