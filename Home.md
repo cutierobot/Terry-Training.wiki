@@ -3,6 +3,26 @@ Welcome to the Terry-Training wiki!
 
 # SQL Setup
 
+
+```sh
+docker pull mcr.microsoft.com/azure-sql-edge
+```
+
+```sh
+docker run -e "ACCEPT_EULA=Y" -e "MSSQL_SA_PASSWORD=YourStrongPassword!" \
+  -p 1433:1433 --name sqlserver \
+  -d mcr.microsoft.com/azure-sql-edge
+```
+
+Connection details for vscode or whatever else you use will be
+
+**Server**: localhost or 127.0.0.1<br/>
+**Port**: 1433<br/>
+**Username**: sa<br/>
+**Password**: YourStrongPassword!<br/>
+
+Just follow everything in [this article](https://medium.com/@aleksej.gudkov/how-to-set-up-a-local-sql-server-on-an-m1-mac-88d0ff0fed4c)
+
 ```SQL
 
 --- Create Database
