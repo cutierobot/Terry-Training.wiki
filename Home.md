@@ -15,9 +15,7 @@ docker pull mcr.microsoft.com/azure-sql-edge
 ```
 
 ```sh
-docker run -e "ACCEPT_EULA=Y" -e "MSSQL_SA_PASSWORD=YourStrongPassword!" \
-  -p 1433:1433 --name sqlserver \
-  -d mcr.microsoft.com/azure-sql-edge
+docker run --cap-add SYS_PTRACE -e 'ACCEPT_EULA=1' -e 'MSSQL_SA_PASSWORD=YourStrongPassword!' -p 1433:1433 --name sqlserver -d mcr.microsoft.com/azure-sql-edge
 ```
 
 Connection details for vscode or whatever else you use will be
