@@ -3,7 +3,7 @@ Welcome to the Terry-Training wiki!
 to set .NET version go to
 Preferences → Build, Execution, Deployment → Toolset and Build
 
-
+and set ".NET CLI executable path"
 <img width="573" height="56" alt="image" src="https://github.com/user-attachments/assets/d978752d-9591-4764-b847-8015260b18fd" />
 
 
