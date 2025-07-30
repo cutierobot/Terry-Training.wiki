@@ -36,3 +36,5 @@ public class ProductDTO
 ## AutoMapper
 Use AutoMapper to convert *Product* including *OrderLine* collection to a *ProductDTO*. Have not done a lot of research into it. will put more details here once I learn more as well.
 
+Follow [this](https://supino0017.medium.com/automapper-for-object-mapping-in-net-8-5b20a034de8c) for a good explanation and diagram
+
