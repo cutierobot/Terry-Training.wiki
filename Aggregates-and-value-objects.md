@@ -60,6 +60,9 @@ i.e
 - for each product and quantity added to a order ensure the stock number for that product is updated as well.
 
 ### Defines a Transaction Boundary
+> All changes to an aggregate must be saved atomically
+
+one aggregate typically means one transaction.
 
 # ValueObjects
 
@@ -68,3 +71,5 @@ i.e
 https://learn.microsoft.com/en-us/dotnet/architecture/microservices/microservice-ddd-cqrs-patterns/net-core-microservice-domain-model
 
 [The Aggregate pattern ](https://learn.microsoft.com/en-us/dotnet/architecture/microservices/microservice-ddd-cqrs-patterns/microservice-domain-model#the-aggregate-pattern)
+
+https://medium.com/@mariammaurice/aggregate-root-design-101-ddd-clean-architecture-net-9-f13a8ee3843b
