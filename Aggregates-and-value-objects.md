@@ -24,6 +24,9 @@ i.e
 - for each product and quantity added to a order ensure the stock number for that product is updated as well.
 
 ### Defines a Transaction Boundary
+> All changes to an aggregate must be saved atomically.
+
+any operation that changes is apart of one transaction.
 
 # ValueObjects
 
