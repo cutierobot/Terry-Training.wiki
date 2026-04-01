@@ -29,7 +29,36 @@ i.e
 any operation that changes is apart of one transaction.
 
 # ValueObjects
+Are objects where we care only about there contents and not there identity. Entities are examples of us caring about the identity. THink Customer entity where it would be possible to have 2 customers with the same name john smith, but that's fine as we have the customerId (Identity) to distinguish them from each other. Address or Currency are examples that don't need identies.
 
+There are two main qualities of Value Objects:
+
+- They are immutable
+- They have no identity
+
+The most important quality of value objects is immutability. The values of a value object can't change once an object is created. If you want to change an individual value, you need to replace the entire value object.
+
+
+## Identity vs Value
+### Identity
+Entities have identities as they are defined what _who_ it is and not what data it holds. "Even if two entities have the same values, they are still different if their identities differ."
+
+```plain
+Customer A: Id = 1, Name = "John Smith"
+Customer B: Id = 2, Name = "John Smith"
+```
+Customer A and Customer B are not the same customer.
+
+
+### Value
+Value objects have no identities as "A Value Object is defined only by the data it contains. If two value objects have the same values, they are considered the same — completely interchangeable."
+
+
+```plain
+var price1 = new Money(10, "USD");
+var price2 = new Money(10, "USD");
+```
+price1 and price2 are the same
 
 # References
 https://learn.microsoft.com/en-us/dotnet/architecture/microservices/microservice-ddd-cqrs-patterns/net-core-microservice-domain-model
@@ -37,3 +66,5 @@ https://learn.microsoft.com/en-us/dotnet/architecture/microservices/microservice
 [The Aggregate pattern ](https://learn.microsoft.com/en-us/dotnet/architecture/microservices/microservice-ddd-cqrs-patterns/microservice-domain-model#the-aggregate-pattern)
 
 https://medium.com/@mariammaurice/aggregate-root-design-101-ddd-clean-architecture-net-9-f13a8ee3843b
+
+[Value Objects in .NET (DDD Fundamentals) by Milan Jovanovic](https://www.milanjovanovic.tech/blog/value-objects-in-dotnet-ddd-fundamentals#implementing-value-objects)
