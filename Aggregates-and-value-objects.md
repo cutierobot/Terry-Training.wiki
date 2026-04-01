@@ -38,6 +38,13 @@ There are two main qualities of Value Objects:
 
 The most important quality of value objects is immutability. The values of a value object can't change once an object is created. If you want to change an individual value, you need to replace the entire value object.
 
+## When To Use Value Objects?
+
+- The concept is defined by its value, not identity.
+- You want to enforce invariants (e.g., “email must be valid”).
+- You want to avoid passing raw primitives around.
+- You want safer, more expressive domain models.
+
 
 ## Identity vs Value
 ### Identity
@@ -60,6 +67,12 @@ var price2 = new Money(10, "USD");
 ```
 price1 and price2 are the same
 
+# Primitive Types
+Basic built in types, int, string that kind of thing.
+
+# Primitive obsession
+Code smell where you realy to much on using primitive types instead of using meaningful concepts.
+
 # References
 https://learn.microsoft.com/en-us/dotnet/architecture/microservices/microservice-ddd-cqrs-patterns/net-core-microservice-domain-model
 
@@ -68,3 +81,5 @@ https://learn.microsoft.com/en-us/dotnet/architecture/microservices/microservice
 https://medium.com/@mariammaurice/aggregate-root-design-101-ddd-clean-architecture-net-9-f13a8ee3843b
 
 [Value Objects in .NET (DDD Fundamentals) by Milan Jovanovic](https://www.milanjovanovic.tech/blog/value-objects-in-dotnet-ddd-fundamentals#implementing-value-objects)
+
+https://learn.microsoft.com/en-us/dotnet/architecture/microservices/microservice-ddd-cqrs-patterns/implement-value-objects#important-characteristics-of-value-objects
