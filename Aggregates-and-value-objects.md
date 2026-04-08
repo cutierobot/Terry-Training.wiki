@@ -83,3 +83,8 @@ https://medium.com/@mariammaurice/aggregate-root-design-101-ddd-clean-architectu
 [Value Objects in .NET (DDD Fundamentals) by Milan Jovanovic](https://www.milanjovanovic.tech/blog/value-objects-in-dotnet-ddd-fundamentals#implementing-value-objects)
 
 https://learn.microsoft.com/en-us/dotnet/architecture/microservices/microservice-ddd-cqrs-patterns/implement-value-objects#important-characteristics-of-value-objects
+
+https://dev.to/chakewitz/implementing-domain-driven-design-with-c-and-entity-framework-1dm9
+
+https://www.dandoescode.com/blog/ddd-modelling-aggregates-vs-entities
+
