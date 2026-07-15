@@ -36,5 +36,7 @@ public class ProductDTO
 ## AutoMapper
 Use AutoMapper to convert *Product* including *OrderLine* collection to a *ProductDTO*. Have not done a lot of research into it. will put more details here once I learn more as well.
 
+AutoMapper removes the need to manual map object-to-object. As we are using Clean Architecture we maintain different models for different layers. Domain Models / Entities hold our database buisness logic tables. DTO's hold's the data we want to send and receive from our users.
+
 Follow [this](https://supino0017.medium.com/automapper-for-object-mapping-in-net-8-5b20a034de8c) for a good explanation and diagram
 
